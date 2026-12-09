@@ -12,7 +12,6 @@ import java.util.regex.Pattern;
 
 /**
  * Created by KAI on 2018/5/18.
- * 14979305+bestK@users.noreply.github.com
  */
 @RestController
 public class Magnet2DownloadController {
