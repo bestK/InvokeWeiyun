@@ -8,7 +8,6 @@ import java.io.IOException;
 
 /**
  * Created by KAI on 2018/5/14.
- * 14979305+bestK@users.noreply.github.com
  */
 public class WeiyunHttpRequestUtils {
 
