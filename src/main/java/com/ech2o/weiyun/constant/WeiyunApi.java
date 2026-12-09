@@ -2,7 +2,6 @@ package com.ech2o.weiyun.constant;
 
 /**
  * Created by KAI on 2018/5/15.
- * 14979305+bestK@users.noreply.github.com
  */
 public class WeiyunApi {
     public static final String HOST = "https://www.weiyun.com";
